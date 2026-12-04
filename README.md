@@ -1,16 +1,13 @@
-## Hi there 👋
+# Newton Paul Pitta
 
-<!--
-**NewtonPaulPitta/NewtonPaulPitta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Co-founder of Nasrev · Programmatic advertising and ad exchange infrastructure**
 
-Here are some ideas to get you started:
+I co-founded [Nasrev](https://nasrev.com), an independent ad exchange that connects publishers and advertisers directly. My work focuses on real-time bidding, connecting supply- and demand-side platforms, and helping publishers understand how their inventory earns revenue.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical focus
+
+- **Ad auctions** — OpenRTB integrations and real-time bid routing
+- **Exchange integrations** — Supply-side platforms (SSPs) and demand-side platforms (DSPs)
+- **Publisher monetization** — Google Ad Manager 360, Google AdX, and earnings reporting
+
+[LinkedIn](https://www.linkedin.com/in/newtonpaulpitta/) · [Nasrev](https://nasrev.com)
