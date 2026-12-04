@@ -4,7 +4,7 @@
 
 I lead operations and partnerships at [Nasrev](https://nasrev.com), an independent ad exchange connecting publishers and advertisers. As CTO, I led partner integrations and managed auction performance. As COO, I bring that technical experience to publisher onboarding, commercial negotiations, and demand growth.
 
-[Nasrev](https://nasrev.com) · [LinkedIn](https://www.linkedin.com/in/newtonpaulpitta/)
+<a href="https://nasrev.com"><img src="https://nasrev.com/favicon.png" width="18" height="18" alt=""> <strong>Nasrev</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/newtonpaulpitta/"><img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/svgs/brands/linkedin.svg" width="18" height="18" alt=""> <strong>LinkedIn</strong></a>
 
 ## Areas of expertise
 
